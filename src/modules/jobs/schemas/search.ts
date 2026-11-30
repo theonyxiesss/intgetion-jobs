@@ -6,7 +6,7 @@ import {
   SECTORS,
   SENIORITY_LEVELS,
 } from "@intgetion/taxonomy/catalog";
-import { isValidTimeZone } from "@intgetion/kit";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 
 const csv = (schema: z.ZodType<string>) =>
   z.preprocess(

@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { EMPLOYMENT_TYPES } from "@intgetion/taxonomy/catalog";
-import { publicHttpUrl } from "@intgetion/companies";
-import { currencyExponent } from "@intgetion/kit";
+import { publicHttpUrl } from "@intgetion/companies/company-mark";
+import { currencyExponent } from "@intgetion/kit/money";
 import { SKILL_CATEGORIES } from "@intgetion/taxonomy/catalog";
 import type { CreateJobInput } from "./index";
 
