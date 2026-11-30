@@ -1,6 +1,6 @@
 {
   "name": "@intgetion/jobs",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Jobs for INTGETION JOB LIST: job lifecycle, drafts, status machine, risk score, skills and languages, imported jobs, FX rates, public search, related jobs and feeds.",
   "license": "UNLICENSED",
   "type": "module",
@@ -10,7 +10,12 @@
     "./ports": "./src/ports.ts",
     "./server": "./src/server/app.ts",
     "./db": "./src/db/owned.ts",
-    "./search": "./src/modules/jobs/schemas/search.ts"
+    "./search": "./src/modules/jobs/schemas/search.ts",
+    "./schemas/hire": "./src/modules/jobs/schemas/hire.ts",
+    "./dto": "./src/modules/jobs/api/dto.ts",
+    "./tag-query": "./src/modules/jobs/service/tag-query.ts",
+    "./fx-rates": "./src/modules/jobs/service/fx-rates.ts",
+    "./job-feed": "./src/modules/jobs/service/job-feed.ts"
   },
   "scripts": {
     "dev": "tsx watch src/server/main.ts",
@@ -20,14 +25,14 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.2",
     "drizzle-orm": "^0.45.3",
     "pino": "10.4.0",
     "postgres": "^3.4.9",
     "tsx": "^4.20.0",
     "zod": "^4.6.5",
-    "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.1",
-    "@intgetion/companies": "github:theonyxiesss/intgetion-companies#v0.1.2"
+    "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.2",
+    "@intgetion/companies": "github:theonyxiesss/intgetion-companies#v0.1.3"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",

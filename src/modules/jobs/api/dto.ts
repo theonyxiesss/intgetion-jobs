@@ -1,6 +1,6 @@
 import type { JobRow } from "../repo/jobs-repo";
-import { publicHttpUrl } from "@intgetion/companies";
-import { toMoneyDto } from "@intgetion/kit";
+import { publicHttpUrl } from "@intgetion/companies/company-mark";
+import { toMoneyDto } from "@intgetion/kit/money";
 
 export function toJobDto(job: JobRow) {
   const moneyInfo = {
